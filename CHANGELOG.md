@@ -1,0 +1,66 @@
+﻿# CATCHER 更新记录## 1.0.5.1 — 2026-12-15
+
+### 更新源引导版
+
+- 默认更新源指向公开更新库 NCG1223/CATCHER-UP_DATE 的 latest.json。
+- 1.0.5 用户需手动升级一次 1.0.5.1，之后可应用内更新。
+- 保持 1.0.5 的数据布局和 7z/迁移逻辑。
+- 不再需要手动设置 CATCHER_UPDATE_URL。
+## 1.0.5 — 2026-12-11
+
+### 数据持续 + 应用内更新
+
+- 程序目录与用户数据分离：新装/升级使用 `UserData`，更新只替换 `app`。
+- 旧 1.0.1–1.0.4 的 `00_库` 自动复制迁移，旧库保留作回滚。
+- 新增 HTTPS `latest.json` + Ed25519 验签 + SHA256 校验的更新客户端。
+- 新增 `updater.ps1`：等待退出、替换 `app`、健康检查后删除旧版；失败回滚。
+- 新增 UPDATE 按钮；1.0.4 用户需手动安装一次 1.0.5。
+- 保持旧 vault、metadata、manifest、报告、dataset 可读。
+- 不做 Authenticode；Windows 10/11 x64。
+
+
+## 1.0.4 — 2026-12-10
+
+### 安全加固版：Credential Manager / key_id / rekey / 临时清理
+
+- Windows Credential Manager 存取 vault 密码，环境变量仍可用。
+- manifest 增加 key_id；SCALE 回填 table_path/report_path/key_id。
+- `vault --rekey` 支持批量换密码；先校验新 vault 再替换。
+- SCALE 临时目录固定到 `00_库/.work`，启动清理残留；迁移改为两阶段删除。
+- SCALE 增加阶段进度回传；保留 1.0.3 的 batch/FTS5/聚合。
+- 仍未做 Authenticode；2000 provider 分页仍受 MalwareBazaar API 限制。
+
+## 1.0.3 — 2026-12-10
+
+### 2000 规模批处理 + 更新内容公告
+
+- 新增本地“更新内容公告”：启动时展示当前版本变更，支持查看完整 CHANGELOG。
+- 新增 01 `batch`：`--total/--batch/--resume`、manifest 状态、断点恢复、失败隔离。
+- 新增每样本 7z AES-256 头加密 vault、`migrate-vault` CLI 与 `SCALE` 批处理入口。
+- 新增 02 FTS5 检索（不可用时自动回退 LIKE），保持 `LibraryIndex.search()` 兼容。
+- 新增去重/家族/聚合：`dataset.csv`、`batch_summary.md`、`duplicate_of`、`family_id`。
+- 保留 1.0.2 的 VAULT、评级统一、双表、证据报告与 dataset_v0。
+- provider 抓取仍受 MalwareBazaar 单次 50 条限制；2000 样本验收以本地分批/合成基准为准，文档不虚报。
+
+## 1.0.2 — 2026-12-09
+
+### 安全与交付修正版
+
+- VAULT：00_库 AES-256 加密封包/解包，可删除明文。
+- 评级统一：01 grade_for / 02 `#高关联样本` >=7.0 / 06 UI 同口径。
+- 01 默认 min_score=7.0，多抓候选并丢弃低分样本。
+- 03 同时生成 8-Sheet 技术版与 5-Sheet v0 交付版。
+- 04 报告增加证据与置信度行。
+- DATA：dataset_v0.csv、feature_distribution.png、dataset_v0_report.md。
+- 签名密钥移出工作树，构建时外部注入。
+
+## 1.0.1 — 2026-12-09
+
+### 首个发行版
+
+- CATCHER 桌面控制台、启动动画、内置说明书、关于本软件。
+- EULA/NOTICE、Nuitka 原生编译、Inno Setup 安装包、权限与安全确认。
+
+
+
+
