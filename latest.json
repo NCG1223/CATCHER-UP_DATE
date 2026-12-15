@@ -1,9 +1,9 @@
 {
-  "version": "1.0.6.1",
+  "version": "1.0.6.2",
   "min_version": "1.0.5",
-  "url": "https://raw.githubusercontent.com/NCG1223/CATCHER-UP_DATE/main/CATCHER_Setup_1.0.6.1.exe",
-  "sha256": "fa12e035d8cf01ee89b2c67dfd113548257a5c6519704b3a301089de0f4cb652",
-  "size": 33632251,
+  "url": "https://raw.githubusercontent.com/NCG1223/CATCHER-UP_DATE/main/CATCHER_Setup_1.0.6.2.exe",
+  "sha256": "39add54c60aadbf4f71e442dd219575ec107d793b9d41a7c2e1a838fa89a5ccd",
+  "size": 33631758,
   "notes_url": "https://raw.githubusercontent.com/NCG1223/CATCHER-UP_DATE/main/CHANGELOG.md",
-  "published_at": "2026-12-15T10:14:10+08:00"
+  "published_at": "2026-12-15T10:47:31+08:00"
 }
