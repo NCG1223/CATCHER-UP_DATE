@@ -1,7 +1,7 @@
 {
   "algorithm": "Ed25519",
   "signatures": {
-    "primary": "EXTwNtfUbxHnLkohmAogwExPwT4cuRGs6ymKVG5TDqE4VTNwM+LKTQiBIwn22OB5BcrNaoi2f9Y/utuXjQdFAQ==",
-    "recovery": "+N4REzHHvEVa2zp833MdF5y3uu2gXJ5Ctvk4SIFq+GF1ojLuXP+JQ9ln6pLSQl31/NHI7ZI4Es19i698fB35Bw=="
+    "primary": "12z0zFoLuMzHXaPBdd+uzaNeeqS0nLrblkhJcYgTu6mVZeeNEvo8nlf7d2bPqBXK4th+jFQhpwbL3Nc4WRJlBQ==",
+    "recovery": "Jr+oUVxEQ9J0NYcSmIE+IlWRBLFb3BO6JfdaAqEYh3ZkFfGstp3lT4PbQsXL/OfgA3zKshAFDFemnjRhXmzzBg=="
   }
 }
